@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="card">
+    <div class="card-header">
+        <h3>Patient Detail: {{ patient }}</h3>
+    </div>
+    <div class="card-body">
+        <p><strong>ID:</strong> {{ patient.patient_id }}</p>
+        <p><strong>DOB:</strong> {{ patient.dob }}</p>
+        <p><strong>Phone:</strong> {{ patient.phone }}</p>
+        <p><strong>Address:</strong> {{ patient.address }}</p>
+        <a href="{% url 'patient_list' %}" class="btn btn-secondary mt-3">Back to Patients</a>
+    </div>
+</div>
+{% endblock %}
